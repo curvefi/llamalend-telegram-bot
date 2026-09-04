@@ -28,7 +28,7 @@
   },
   "devDependencies": {
     "serverless": "^4.4.4",
-    "serverless-lift": "^1.30.2"
+    "serverless-lift": "^1.37.7"
   },
   "overrides": {
     "serverless-lift": {
